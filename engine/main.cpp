@@ -2,6 +2,8 @@
 #include <vector>
 #include <string>
 
+#include "filereader.h"
+
 using namespace std;
 
 int main()
@@ -13,4 +15,8 @@ int main()
         cout << word << " ";
     }
     cout << endl;
+
+    int count = GetFileLines("C:/Users/dalbir/Documents/MyProjects/Fintech-Project/engine/test.txt");
+    cout << "Count: " << count << endl;
+    
 }
