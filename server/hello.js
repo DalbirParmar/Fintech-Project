@@ -1,1 +1,1 @@
-print("skibdi")
+console.log("skibdi")
