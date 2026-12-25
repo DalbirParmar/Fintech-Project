@@ -1,4 +1,4 @@
-# Fintech-Project
+<!-- # Fintech-Project
 
 
 # Instructions (From Claude)
@@ -190,4 +190,4 @@ Part C: warnings, each with line number and message
 - Outlier: flag above [YOU DECIDE: number] standard deviations, minimum [YOU DECIDE: number] transactions in a category
 - Category list: [YOU DECIDE: e.g. groceries, dining, transport, subscriptions, shopping, travel, health, other]
 
-
+ -->
